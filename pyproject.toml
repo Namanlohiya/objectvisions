@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "objectvisions"
+version = "0.0.1"
+description = "Real-time Object Detection using OpenCV DNN"
+readme = "Readme.md"
+requires-python = ">=3.8"
+
+authors = [
+  { name = "Naman Lohiya", email = "your_email@gmail.com" }
+]
+
+license = "MIT"
+
+dependencies = [
+  "opencv-python",
+  "numpy"
+]

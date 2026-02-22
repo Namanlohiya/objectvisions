@@ -1,0 +1,12 @@
+LICENSE
+Readme.md
+pyproject.toml
+objectvisions/__init__.py
+objectvisions/detector.py
+objectvisions/model.py
+objectvisions/utils.py
+objectvisions.egg-info/PKG-INFO
+objectvisions.egg-info/SOURCES.txt
+objectvisions.egg-info/dependency_links.txt
+objectvisions.egg-info/requires.txt
+objectvisions.egg-info/top_level.txt
